@@ -31,7 +31,7 @@ toc: true
 
 ## Installation
 
-Haystack 3.4 or later:
+Haystack 3.4 or later, Python 3.11 or later:
 
 ```bash
 pip install haystack-atr

@@ -6,7 +6,7 @@ It plugs into the extension points Haystack 3 already has: the `before_tool` and
 
 ## Install
 
-Haystack 3.4 or later:
+Haystack 3.4 or later, Python 3.11 or later:
 
 ```sh
 pip install haystack-atr

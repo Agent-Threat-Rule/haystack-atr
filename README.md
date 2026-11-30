@@ -6,10 +6,10 @@ It plugs into the extension points Haystack 3 already has: the `before_tool` and
 
 ## Install
 
-Not on PyPI yet. Install from this repository (Haystack 3.4 or later):
+Haystack 3.4 or later:
 
 ```sh
-pip install "haystack-atr @ git+https://github.com/Agent-Threat-Rule/haystack-atr"
+pip install haystack-atr
 ```
 
 ## Use with an Agent

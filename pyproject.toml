@@ -9,6 +9,7 @@ authors = [{ name = "Agent Threat Rules" }]
 dependencies = ["haystack-ai>=3.4.0", "pyatr>=0.5.0"]
 
 [project.urls]
+Repository = "https://github.com/Agent-Threat-Rule/haystack-atr"
 Homepage = "https://github.com/Agent-Threat-Rule/agent-threat-rules"
 Issues = "https://github.com/Agent-Threat-Rule/haystack-atr/issues"
 

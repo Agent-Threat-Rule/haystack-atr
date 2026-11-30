@@ -31,10 +31,10 @@ toc: true
 
 ## Installation
 
-`haystack-atr` is not on PyPI yet. Install it from the repository (Haystack 3.4 or later):
+Haystack 3.4 or later, Python 3.11 or later:
 
 ```bash
-pip install "haystack-atr @ git+https://github.com/Agent-Threat-Rule/haystack-atr"
+pip install haystack-atr
 ```
 
 ## Usage

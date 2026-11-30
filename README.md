@@ -6,10 +6,10 @@ It plugs into the extension points Haystack 3 already has: the `before_tool` and
 
 ## Install
 
-Not on PyPI yet. Install from this repository (Haystack 3.4 or later):
+Haystack 3.4 or later, Python 3.11 or later:
 
 ```sh
-pip install "haystack-atr @ git+https://github.com/Agent-Threat-Rule/haystack-atr"
+pip install haystack-atr
 ```
 
 ## Use with an Agent
@@ -31,6 +31,8 @@ agent = Agent(
 
 - `ATRToolCallStrategy` checks each pending tool call (tool name and arguments). A rejected call does not run; the model receives a tool result that names the rules that matched. It is a confirmation strategy, so it can share a `ConfirmationHook` with human approval for specific tools (`{"delete_file": ..., "*": ATRToolCallStrategy()}`). A tool with its own entry uses that strategy instead of the `"*"` ATR entry, so its calls are not checked by ATR.
 - `ATRToolResultHook` checks the results of the tools that just ran. A result that is blocked is replaced with an error result naming the rules, so the model never reads the original text.
+
+If the rule engine raises, the error leaves the agent: the pending tool does not run, or the result does not reach the model. `tests/test_agent.py` runs both hooks in a real Agent, on the sync and async paths, with a scripted chat generator.
 
 ## Use in a pipeline
 

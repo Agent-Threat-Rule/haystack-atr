@@ -4,11 +4,12 @@ version = "0.1.0"
 description = "Agent Threat Rules for Haystack agents: local, no-network checks on tool calls, tool results and messages"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [{ name = "Agent Threat Rules" }]
 dependencies = ["haystack-ai>=3.4.0", "pyatr>=0.5.0"]
 
 [project.urls]
+Repository = "https://github.com/Agent-Threat-Rule/haystack-atr"
 Homepage = "https://github.com/Agent-Threat-Rule/agent-threat-rules"
 Issues = "https://github.com/Agent-Threat-Rule/haystack-atr/issues"
 
